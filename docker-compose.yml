@@ -1,0 +1,17 @@
+services:
+  web:
+    build: .
+    volumes:
+      - ./app:/usr/share/nginx/html
+      - ./config/config.json:/usr/share/nginx/html/config.json
+    environment:
+      - NGINX_HOST=localhost
+      - NGINX_PORT=80
+    networks:
+      - internal_network
+    container_name: company-landing-page
+    restart: unless-stopped
+
+networks:docker 
+  internal_network:
+    external: true

@@ -1,0 +1,14 @@
+{
+  "companySiren": "SIREN_NUMBER_HERE",
+  "ownedDomains": [
+    {
+      "name": "Brand Name",
+      "description": "Description of the brand or service",
+      "url": "https://example.com/",
+      "address": "123 Street Name, City, Country",
+      "image": "https://via.placeholder.com/400x300?text=Brand+Name"
+    }
+  ],
+  "siteName": "Company Name - Website Title",
+  "siteLogo": "https://via.placeholder.com/200x100?text=Company+Logo"
+}

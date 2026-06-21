@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page - Entreprise</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header with Logo and Site Name -->
+        <header class="header">
+            <div class="header-content">
+                <img id="siteLogo" src="" alt="Logo de l'entreprise" class="logo">
+                <h1 id="siteName"></h1>
+            </div>
+        </header>
+
+        <!-- Main Company Information Section -->
+        <main class="main-content">
+            <section class="company-section">
+                <div id="loadingMessage" class="loading">Chargement des informations de l'entreprise...</div>
+                <div id="errorMessage" class="error" style="display:none;"></div>
+                
+                <div id="companyInfo" class="company-info" style="display:none;">
+                    <div class="company-header">
+                        <h2 id="companyName"></h2>
+                        <p id="companyDescription" class="company-description"></p>
+                    </div>
+
+                    <div class="company-details">
+                        <div class="detail-item">
+                            <h3>Adresse</h3>
+                            <p id="companyAddress"></p>
+                        </div>
+                        <div class="detail-item">
+                            <h3>Commune</h3>
+                            <p id="companyCity"></p>
+                        </div>
+                        <div class="detail-item">
+                            <h3>Code Postal</h3>
+                            <p id="companyPostalCode"></p>
+                        </div>
+                        <div class="detail-item">
+                            <h3>Activité Principale</h3>
+                            <p id="companyActivity"></p>
+                        </div>
+                        <div class="detail-item">
+                            <h3>Nombre d'établissements ouverts</h3>
+                            <p id="companyEstablishments"></p>
+                        </div>
+                        <div class="detail-item">
+                            <h3>SIREN</h3>
+                            <p id="companySiren"></p>
+                        </div>
+                    </div>
+
+                    <div id="managementSection" class="management-section" style="display:none;">
+                        <h3>Direction</h3>
+                        <div id="managementList" class="management-list"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Owned Domains/Companies Section -->
+            <section id="domainsSection" class="domains-section" style="display:none;">
+                <h2>Nos marques et services</h2>
+                <div id="domainsList" class="domains-grid"></div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; <span id="footerYear"></span> Tous droits réservés.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
